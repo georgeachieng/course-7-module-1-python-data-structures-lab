@@ -3,6 +3,6 @@
 def student_generator(student_list, major):
     """
     Generate student records filtered by major lazily for memory efficiency
-    using a Python generator.
+    using a Python generator expression.
     """
-    pass
+    return (student for student in student_list if student[2].lower() == major.lower())
